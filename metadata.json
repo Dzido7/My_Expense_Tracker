@@ -1,0 +1,6 @@
+{
+  "name": "WealthWise",
+  "description": "A comprehensive personal finance tracker with expense logging, budgeting, savings goals, and debt payoff tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["FINANCE"]
+}
